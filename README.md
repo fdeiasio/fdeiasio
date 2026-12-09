@@ -21,6 +21,13 @@ TCP to a host workstation at 30 fps, so the vision stack runs off the glasses.
 
 `Unity` `C#` `TCP` `Magic Leap 2` `augmented reality`
 
+### [q-lander](https://github.com/fdeiasio/q-lander)
+
+Reinforcement learning on a Lunar Lander game written from scratch in C++ with raylib. Tabular
+Q-Learning and Double Deep Q-Learning agents, with training, evaluation and live viewing.
+
+`C++` `raylib` `reinforcement learning` `Q-learning` `DQN`
+
 ## Contact
 
 - LinkedIn: [linkedin.com/in/fdeiasio](https://www.linkedin.com/in/fdeiasio/)
