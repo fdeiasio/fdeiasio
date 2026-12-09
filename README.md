@@ -24,4 +24,3 @@ TCP to a host workstation at 30 fps, so the vision stack runs off the glasses.
 ## Contact
 
 - LinkedIn: [linkedin.com/in/fdeiasio](https://www.linkedin.com/in/fdeiasio/)
-- Email: francesco.deiasio4@gmail.com
